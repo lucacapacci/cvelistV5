@@ -1,12 +1,12 @@
 {
-  "fetchTime": "2027-01-02T12:19:59.909Z",
+  "fetchTime": "2027-01-02T13:30:46.602Z",
   "numberOfChanges": 1,
   "new": [
     {
-      "cveId": "CVE-2026-163830",
-      "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-163830",
-      "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163830.json",
-      "dateUpdated": "2027-01-02T12:15:15.562Z"
+      "cveId": "CVE-2026-163833",
+      "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-163833",
+      "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163833.json",
+      "dateUpdated": "2027-01-02T13:30:17.187Z"
     }
   ],
   "updated": [],
